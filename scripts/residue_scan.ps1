@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 <#
 .SYNOPSIS
   卸载残留巡检：只读盘点某个软件卸载后还在 Windows 上留下的痕迹。
